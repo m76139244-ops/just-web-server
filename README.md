@@ -16,6 +16,7 @@ Here is 2 way if you don’t have Python, you can choose it:
 2. chmod -x main
 3. ./main
 That's all! I am waiting for your replenishments to my code or suggestions for improvement.
+P. S. if you do not display the pictures then change their names to English and remove the gaps!
 0.0.1
 
 RUSSIAN
@@ -33,4 +34,5 @@ My_project
 2. chmod -x main
 3. ./main
 Это всё! Жду ваших пополнений в мой код или предложений по улучшению.
+P. S. если у вас не отображаются фотки то смените их названия на английские и уберите пробелы!
 0.0.1
